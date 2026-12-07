@@ -5,7 +5,7 @@
   ...
 }: let
   # Read the final settings after NixOS module definitions have been merged.
-  cfgSettings = config.programs.noctalia-greeter.settings;
+  cfgSettings = config.services.displayManager.noctalia-greeter;
 
   # Preserve the configured cursor settings while replacing its path with a Nix store path.
   finalSettings =
@@ -25,7 +25,7 @@ in {
   ];
 
   # Shared greeter settings for all hosts.
-  programs.noctalia-greeter = {
+  services.displayManager.noctalia-greeter = {
     enable = true;
     greeter-args = "";
     settings = {

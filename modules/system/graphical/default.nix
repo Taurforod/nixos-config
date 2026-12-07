@@ -12,6 +12,8 @@
     ./flatpak.nix
   ];
 
+  services.displayManager.defaultSession = "niri";
+
   programs.appimage.enable = true;
 
   services.xserver = {
