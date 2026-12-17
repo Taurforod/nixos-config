@@ -8,7 +8,6 @@
     alsa.enable = true;
     alsa.support32Bit = true; # Support 32-bit ALSA applications, including games.
     pulse.enable = true;
-    jack.enable = true;
     wireplumber.enable = true; # Manage audio devices and routing.
   };
 }
