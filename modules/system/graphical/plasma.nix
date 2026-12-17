@@ -1,6 +1,9 @@
 {pkgs, ...}: {
   services.desktopManager.plasma6.enable = true;
 
+  # Disable KDE personal information management applications and services.
+  programs.kde-pim.enable = false;
+
   # Login is handled by the Noctalia greeter configured in greeter.nix.
   services.displayManager.sddm.enable = false;
 
