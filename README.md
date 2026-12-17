@@ -4,7 +4,7 @@ My personal NixOS and Home Manager configuration for three
 `x86_64-linux` machines.
 
 The configuration uses Nix flakes, Niri with Noctalia, and KDE Plasma 6.
-Most packages come from NixOS 26.05, with selected applications and
+Most packages come from NixOS 26.11, with selected applications and
 kernels taken from a separately pinned unstable input.
 
 ## Hosts
@@ -85,9 +85,9 @@ Noctalia settings are selected by hostname from
 
 ## Package sources
 
-- `nixpkgs`: NixOS 26.05.
+- `nixpkgs`: NixOS 26.11.
 - `nixpkgs-unstable`: selected applications and kernels.
-- `home-manager`: the matching 26.05 release branch.
+- `home-manager`: the matching 26.11 release branch.
 - Stylix, Noctalia, and Noctalia Greeter: separate flake inputs.
 
 `flake.lock` records the exact revisions used by the configuration.
